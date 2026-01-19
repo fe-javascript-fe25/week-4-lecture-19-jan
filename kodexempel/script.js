@@ -52,9 +52,9 @@ function printTextToConsole(event) {
     console.log(event.target.textContent);
 }
 
-for(let textRef of textRefs) {
+textRefs.forEach(textRef => {
     textRef.addEventListener('mouseover', (event) => {
         console.log(event.target.textContent);
         event.target.classList.toggle('t-red');
     });
-}
+})
